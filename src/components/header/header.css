@@ -1,0 +1,65 @@
+.navbar{
+    height: 80px;
+    width: 100%;
+    background: #2d314d;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 60px;
+    color: white;
+}
+.logo{
+    font-size: 35px;
+    font-weight: bold;
+}
+.logo :nth-child(2){
+    color:#9b87f5;
+}
+
+.nav-link{
+   display: flex;
+    align-items: center;
+    justify-content: space-between; 
+    gap: 25px;
+}
+.nav-link li{
+    list-style: none;
+
+}
+.nav-link a{
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+}
+.nav-btn button{
+    border: none;
+    padding: 6px 10px;
+    margin-left: 10px;
+     font-size: 14px;
+     background: none;
+     color: white;
+}
+.nav-btn :nth-child(2){
+    background: #9b87f5;
+    border-radius: 10px;
+    padding: 8px 12px;
+}
+.burgur-icon{
+    display:none;
+}
+
+
+
+@media(max-width:1100px)
+{
+    .nav{
+            display:none;
+        }
+    .nav-btn{
+        display:none;
+    }
+    .burgur-icon{
+            display:block;
+        }
+
+}

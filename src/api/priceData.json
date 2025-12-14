@@ -1,0 +1,49 @@
+[
+    {
+       "id":1,
+       "type":"Basic", 
+       "price":"$0",
+       "description":"Perfect for beginners getting started with crypto trading.",
+       "button":"Get Started",
+       "includes":"What's included:",
+       "service1":"Access to 20+ cryptocurrencies",
+       "service2":"Basic charting tools",
+       "service3":"Market data with 15-min delay",
+       "service4":"Email support",
+       "service5":"Mobile app access"
+    },
+
+    {
+       "id":2,
+       "type":"Pro", 
+       "price":"$19/month",
+       "description":"PDesigned for active traders seeking advanced tools.",
+       "button":"Get Started",
+       "includes":"What's included:",
+       "service1":"Access to 50+ cryptocurrencies",
+       "service2":"Advanced  charting tools",
+       "service3":"Real-time market data",
+       "service4":"Priority email support",
+       "service5":"Reduced trading fees (0.1%)",
+       "service6":"API access",
+       "service7":"Portfolio analytics"
+    },
+
+    {
+       "id":3,
+       "type":"Enterprise", 
+       "price":"$49/month",
+       "description":"Comprehensive solution for professional traders.",
+       "button":"Get Started",
+       "includes":"What's included:",
+       "service1":"Access to 20+ cryptocurrencies",
+       "service2":"Basic charting tools",
+       "service3":"Real-time market data",
+       "service4":"24/7 dedicated support",
+       "service5":"Zero trading fees",
+       "service6":"Advanced API access",
+       "service7":"Institutional-grade security",
+       "service8":"Custom reporting",
+       "service9":"Team management"
+    }
+]

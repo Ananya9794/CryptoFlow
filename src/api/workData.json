@@ -1,0 +1,20 @@
+[
+    {
+        "id":1,
+        "icon":"FiDownload",
+        "heading":"Create Your Account",
+        "content":"Sign up in minutes with our streamlined onboarding process. No complicated forms or lengthy verification."
+    },
+     {
+        "id":2,
+        "icon":"LuWallet",
+        "heading":"Fund Your Wallet",
+        "content":"Easily deposit crypto or fiat through multiple payment options with zero deposit fees."
+    },
+     {
+        "id":3,
+        "icon":"SiProgress",
+        "heading":"Start Trading",
+        "content":"Access 50+ cryptocurrencies and start trading immediately with intuitive tools and real-time data."
+    }
+]

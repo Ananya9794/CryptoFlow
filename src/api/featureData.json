@@ -1,0 +1,38 @@
+[
+    {
+        "id":1,
+        "icon":"IoAnalyticsOutline",
+        "heading":"Real-time Analytics",
+        "content":"Monitor market movements with advanced charts and indicators updated in real-time."
+    },
+     {
+        "id":2,
+        "icon":"FaLock",
+        "heading":"Bank-level Security",
+        "content":"Your assets are protected with military-grade encryption and multi-factor authentication.."
+    },
+     {
+        "id":3,
+        "icon":"RiShining2Fill",
+        "heading":"Instant Execution",
+        "content":"Execute trades in milliseconds with our high-performance trading engine."
+    },
+     {
+        "id":4,
+        "icon":"FaPortrait",
+        "heading":"Smart Portfolio",
+        "content":"Optimize your crypto holdings with AI-powered portfolio suggestions."
+    },
+     {
+        "id":5,
+        "icon":"AiOutlineAlert",
+        "heading":"Price Alerts",
+        "content":"Never miss an opportunity with customizable price alerts and notifications."
+    },
+     {
+        "id":6,
+        "icon":"GrStorage",
+        "heading":"Cold Storage",
+        "content":"Majority of assets stored in offline cold wallets for maximum security."
+    }
+]
